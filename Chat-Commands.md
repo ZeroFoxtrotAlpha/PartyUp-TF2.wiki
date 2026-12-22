@@ -9,7 +9,8 @@ Type these in game chat. Every command also works in the console as `party <comm
 | `/p ready` / `/p unready` | Mark yourself ready / take it back |
 | `/p host` / `/p host stop` | Leader: host a private match over Steam P2P / stop |
 | `/p back` | Rejoin the match (members: the leader's; leader: your last one, and the party follows) |
-| `/p rejoin` | Rejoin your last party |
+| `/p rejoin` | Rejoin your last party (PartyUp never rejoins by itself) |
+| `/p inviterecent` | Invite everyone from your last party (also `/p invitelast`) |
 | `/p q <1-8>` | Quick chat: Ready!, Need help!, Titan ready., On my way., Regroup!, ... |
 | `/p lead <name>` | Leader: hand leadership to another member |
 | `/p kick <name>` | Leader: remove someone |
