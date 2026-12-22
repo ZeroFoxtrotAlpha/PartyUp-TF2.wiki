@@ -18,4 +18,4 @@ Current stable version: **1.6.1** ([release](https://github.com/ZeroFoxtrotAlpha
 - Everyone in the party has PartyUp installed, on the same version.
 
 ## What's next
-See the [roadmap](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/blob/main/ROADMAP.md). Next up is 1.7 (server picker, "wait for me" queue, party matchmaking and a keybinds screen). Ideas and bugs: [open an issue](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/issues).
+See the [roadmap](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/blob/main/ROADMAP.md). Next up is **1.6.2** (on beta first): fixes for party chat, the Party page and invites, and team selection in the private match lobby. After that, 1.7 (server picker, "wait for me" queue, party matchmaking and a keybinds screen). Ideas and bugs: [open an issue](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/issues).
