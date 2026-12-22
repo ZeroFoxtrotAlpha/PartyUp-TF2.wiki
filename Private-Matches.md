@@ -27,8 +27,13 @@ Open your own lobby once before joining, so PartyUp has seen your loadouts. In t
 ## Chat in a private match
 In the private match lobby, the chat box is the match's own chat. Party chat is `/p <message>`.
 
-## Known issue
-After a free-for-all mode (Gun Game, Sticks and Stones), opening the **Scoreboard** tab on the post-game screen drops you to the main menu, and as host it ends the match for everyone. It's a Northstar scoreboard bug; skip that tab after those modes.
+## Known issues
+**In the private match lobby** (the ready room before the match starts), planned for 1.6.2:
+- Party chat doesn't work.
+- The Party page won't open, so you can't invite anyone from there. Invite everyone before the leader starts the private match.
+- Picking a team does nothing.
+
+**After a free-for-all mode** (Gun Game, Sticks and Stones), opening the **Scoreboard** tab on the post-game screen drops you to the main menu, and as host it ends the match for everyone. It's a Northstar scoreboard bug; skip that tab after those modes.
 
 ## If a join fails
 - **Party → More → Check My Network** (`/p netcheck`) checks that you're online and the Steam relay is available.
