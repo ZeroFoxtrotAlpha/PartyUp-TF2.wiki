@@ -21,6 +21,11 @@
 
 The manager updates itself, and removes older copies of itself from its folder when it starts (newer and channel-named copies are kept).
 
+Planned for the manager ([roadmap](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/blob/main/ROADMAP.md#partyup-manager)):
+- **Player counts:** Northstar players online and servers up, on Home.
+- **Servers tab:** populated servers (players, map, mode, ping) that you can start the game and join. Each shows the mods it needs, and once the Mods tab can install mods from Thunderstore, joining installs or updates the ones you're missing first.
+- **Mod manager:** browse, install, update, turn on or off and remove Thunderstore mods.
+
 To try it from the stable manager, set **Tools → Manager updates** to **Testing**. To go back, set it to **Stable**: Home then offers the stable manager.
 
 ### Manager 0.1.0 (stable)
