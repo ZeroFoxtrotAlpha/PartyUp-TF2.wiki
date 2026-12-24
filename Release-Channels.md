@@ -19,7 +19,7 @@ The manager has its own releases, tagged `manager-<version>`:
 | Track | Branch | Now |
 |---|---|---|
 | **Stable** | [`manager-stable`](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/tree/manager-stable) | [Manager 0.1.0](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/releases/tag/manager-0.1.0) |
-| **Testing** | [`manager-testing`](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/tree/manager-testing) | [Manager 0.2.0 Testing 6](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/releases/tag/manager-0.2.0-testing.6) |
+| **Testing** | [`manager-testing`](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/tree/manager-testing) | [Manager 0.2.0 Testing 7](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/releases/tag/manager-0.2.0-testing.7) |
 
 Switch tracks with **Tools → Manager Updates**.
 
