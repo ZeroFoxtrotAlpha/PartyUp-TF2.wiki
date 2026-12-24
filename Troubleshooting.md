@@ -6,7 +6,7 @@
 | In the private match lobby, party chat doesn't work, the Party page won't open, or picking a team does nothing | Known issues, planned for 1.6.2. For now, invite everyone before the leader starts the private match. |
 | Opening the Scoreboard tab after a match drops you to the main menu | A Northstar scoreboard bug after free-for-all modes (Gun Game, Sticks and Stones) in a private match. As host, it also ends the match for everyone. Skip the Scoreboard tab after those modes until it's fixed. |
 | Party page says Steam isn't available | Start Steam and sign in before launching Titanfall 2, or use **Play** in the PartyUp Manager, which starts Steam for you. You must own Titanfall 2 on Steam. |
-| The manager says Steam or the EA app is missing, but it's installed | Point the manager to it: **Tools → Folders → Choose...** for `steam.exe` or `EADesktop.exe` (Manager 0.2.0). |
+| The manager says Steam or the EA app is missing, but it's installed | Point the manager to it: **Tools → Folders → Choose...** for `steam.exe` or `EADesktop.exe`. |
 | The manager can't install Northstar | If Titanfall 2 is in Program Files (common for EA app installs), Windows may block the write. Close the manager and run it as administrator (right-click → Run as administrator). |
 | Your antivirus removes `PartyUpSteam.exe` | It's a new unsigned program. Allow it, or build it yourself (see [[Building from Source]]). |
 | Members don't follow the leader | If PartyUp says you're missing mods, install them, then press **Rejoin** or type `/p follow`. Otherwise just `/p follow`: it turns following on and retries. |
