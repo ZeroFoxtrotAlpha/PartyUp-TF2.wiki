@@ -4,7 +4,7 @@ PartyUp ships on four channels. Pick yours in the PartyUp Manager under **Versio
 |---|---|---|---|---|
 | **Stable** | [`main`](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/tree/main) | For everyone | GitHub "Latest" release and Thunderstore | [1.6.1](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/releases/tag/1.6.1) |
 | **Beta** | [`beta`](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/tree/beta) | Should work, may have bugs | GitHub pre-release | [1.6.2-beta.1](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/releases/tag/1.6.2-beta.1) |
-| **Alpha** | [`alpha`](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/tree/alpha) | Newer features, lightly tested | GitHub pre-release | Same as stable (1.6.1) |
+| **Alpha** | [`alpha`](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/tree/alpha) | Newer features, lightly tested | GitHub pre-release | [1.6.2-alpha.1](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/releases/tag/1.6.2-alpha.1) |
 | **Labs** | [`labs`](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/tree/labs) | Experiments and invited playtests; may not work at all | GitHub pre-release, never Thunderstore | Same as stable (1.6.1) |
 
 Work moves upward: labs → alpha → beta → main. Since 1.6.1, every change goes to beta before it reaches stable.
