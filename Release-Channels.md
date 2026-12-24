@@ -1,4 +1,4 @@
-PartyUp ships on four channels. Pick yours in the PartyUp Manager: **Versions → PartyUp Channel** (Manager 0.2.0) or **Home → Channel** (Manager 0.1.0).
+PartyUp ships on four channels. Pick yours in the PartyUp Manager under **Versions → PartyUp Channel**.
 
 | Channel | Branch | What it is | Where it's released | Now |
 |---|---|---|---|---|
@@ -18,8 +18,8 @@ The manager has its own releases, tagged `manager-<version>`:
 
 | Track | Branch | Now |
 |---|---|---|
-| **Stable** | [`manager-stable`](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/tree/manager-stable) | [Manager 0.1.0](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/releases/tag/manager-0.1.0) |
-| **Testing** | [`manager-testing`](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/tree/manager-testing) | [Manager 0.2.0 Testing 7](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/releases/tag/manager-0.2.0-testing.7) |
+| **Stable** | [`manager-stable`](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/tree/manager-stable) | [Manager 0.2.0](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/releases/tag/manager-0.2.0) |
+| **Testing** | [`manager-testing`](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/tree/manager-testing) | None right now |
 
 Switch tracks with **Tools → Manager Updates**.
 
