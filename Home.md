@@ -26,10 +26,13 @@ Made by **David Vernon** ([ZeroFoxtrotAlpha](https://github.com/ZeroFoxtrotAlpha
 - Everyone in the party has PartyUp installed, on the same version.
 
 ## What's next
-1.7 is the version that's maintained from here: fixes and small additions.
+In this order, with no dates yet:
+- **1.7.1:** every page works with a controller. In a match, tap D-pad Right for a Party Ping, or hold it for Quick Chat.
+- **1.8.0:** the game starts through Steam, which brings the Steam overlay (Shift+Tab), Steam's on-screen keyboard, and ready-made layouts for the Steam Deck, the Steam Controller and other controllers.
+- **1.9.0:** Linux, tested on the Steam Deck and Steam Machine first, with a PartyUp Manager for Linux and larger buttons for touch.
 
 Planned, but not scheduled:
-- **VR support,** for when multiplayer is live in [Titanfall 2 VR](https://github.com/CircuitLord/CircuitLordVRModInstaller).
+- **VR support,** for when multiplayer is back in [Titanfall 2 VR](https://github.com/CircuitLord/CircuitLordVRModInstaller).
 - **Campaign co-op** with your party, using [cat_or_not](https://github.com/catornot)'s co-op work for Northstar or [CoopLab](https://github.com/Lutzemon/cooplab).
 
 The full list is in the [roadmap](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/blob/main/ROADMAP.md). Ideas and bugs: [open an issue](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/issues).
