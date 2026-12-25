@@ -35,5 +35,6 @@ In this order, with no dates yet:
 Planned, but not scheduled:
 - **VR support,** for when multiplayer is back in [Titanfall 2 VR](https://github.com/CircuitLord/CircuitLordVRModInstaller).
 - **Campaign co-op** with your party, using [cat_or_not](https://github.com/catornot)'s co-op work for Northstar or [CoopLab](https://github.com/Lutzemon/cooplab).
+- **VR campaign co-op** with your party, once the two above work together.
 
 The full list is in the [roadmap](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/blob/main/ROADMAP.md). Ideas and bugs: [open an issue](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/issues).
