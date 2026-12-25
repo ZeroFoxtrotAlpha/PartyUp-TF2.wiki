@@ -17,7 +17,7 @@
 | The manager says Steam or the EA app is missing, but it's installed | Point the manager to it: **Tools → Folders → Choose** for `steam.exe` or `EADesktop.exe`. |
 | The manager can't install Northstar | If Titanfall 2 is in Program Files (common for EA app installs), Windows may block the write. Close the manager and run it as administrator (right-click → Run as administrator). |
 | Your antivirus removes `PartyUpSteam.exe` | It's a new unsigned program. Allow it, or build it yourself (see [[Building from Source]]). |
-| Shift+Tab doesn't open the Steam overlay | Steam only adds its overlay to games it starts itself. Use PartyUp's Invite Friends instead. (Planned for 1.8.0.) |
+| Shift+Tab doesn't open the Steam overlay | Steam only adds its overlay to games it starts itself. In Steam, open Titanfall 2 → Properties, set the launch option to `-northstar`, and press Play in Steam. Take it out again to play on the official servers. The manager's **Play** button is planned to do this in 1.8.0. |
 | A script error mentions `partyup` | Open an [issue](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/issues) with your newest log from `R2Northstar\logs\`. |
 
 ## Reporting a bug
