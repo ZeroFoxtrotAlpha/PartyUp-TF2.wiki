@@ -10,7 +10,7 @@ These projects do different jobs, and you can use several of them together. Part
 | **[r2modman](https://github.com/ebkr/r2modmanPlus)** | A mod manager for many games. Thunderstore Mod Manager is a version of it. | Modding more than one game, with separate profiles. |
 | **[Papa](https://github.com/AnActualEmerald/papa)** | A command line tool that installs Northstar and mods. | People who prefer a terminal. |
 
-**PartyUp and Ion.** Ion has friends' parties and private matches without port forwarding too. It replaces Northstar, redesigns most menus and also plays on the official servers. PartyUp is a mod on top of Northstar: you invite Steam friends, the party follows the leader from server to server, and it has its own voice chat. The two haven't been tested together, and both change the lobby menu.
+**PartyUp and Ion.** Ion has friends' parties and private matches without port forwarding too, and brings your loadouts into them. It replaces Northstar, redesigns most menus and also plays on the official servers. PartyUp is a mod on top of Northstar: you invite Steam friends, the party follows the leader from server to server, and it has its own voice chat. The two haven't been tested together, and both change the lobby menu.
 
 ## Playing with friends
 
@@ -21,29 +21,29 @@ These projects do different jobs, and you can use several of them together. Part
 | **Inviting** | From the game, in Steam, or by asking to join on Discord | No EA invite needed to join a friend's party | Not through Steam or Origin |
 | **The party follows the leader to a server** | ✓ Yes | Not listed | On its roadmap |
 | **Private matches without port forwarding** | ✓ Yes, over Steam. Party members join by themselves | ✓ Yes, over Epic Online Services. Friends connect with your P2P address | No, UDP port 37015 has to be open |
-| **Your loadouts in a friend's private match** | ✓ Yes | Not listed | Not listed |
+| **Your loadouts in a friend's private match** | ✓ Yes | ✓ Yes, with your whole Northstar profile | ✓ Yes, if you join from the server browser |
 | **Party voice chat across servers** | ✓ Yes | Not listed | Not listed |
 | **Mods a server needs** | From Thunderstore, after asking you | Northstar's downloads, plus unverified mods a server sends | Its own mod downloads |
-| **Official servers** | No, Northstar only | ✓ Yes, without a restart | Runs separately from them |
+| **Official servers** | No, Northstar only | ✓ Yes, without a restart | ✓ Yes, after a restart |
 | **Menus** | Adds party pages in the game's style | Redesigns most menus | The game's own, with additions |
 
 ## The managers
 All of these install and update Northstar, and get mods from Thunderstore.
 
-| | PartyUp Manager 0.3.0 | FlightCore 3.2.0 | VTOL 3.0.7 | Viper 1.13.0 | r2modman 3.2.22 | Papa 4.1.0 |
+| | PartyUp Manager 0.3.0 | FlightCore 3.2.2 | VTOL 3.0.7 | Viper 1.13.0 | r2modman 3.2.22 | Papa 4.1.0 |
 |---|---|---|---|---|---|---|
 | **Can install PartyUp** | ✓ Yes | No, it refuses mods with a plugin | Not tested | Not tested | ✓ Yes | Not tested |
-| **Server list with Join** | ✓ Yes | Not listed | Not listed | Not listed | Not listed | Not listed |
-| **Starts Northstar** | ✓ Yes | ✓ Yes | ✓ Yes | ✓ Yes | ✓ Yes | No |
-| **Starts the official game** | No | No | ✓ Yes | ✓ Yes | ✓ Yes | No |
-| **Mod profiles** | Uses r2modman's | Not listed | ✓ Yes | Not listed | ✓ Yes | Not listed |
+| **Server list with Join** | ✓ Yes | No, only how many are playing | No | No, only how many are playing | No | No |
+| **Starts Northstar** | ✓ Yes | ✓ Yes | ✓ Yes | ✓ Yes | ✓ Yes | ✓ Yes |
+| **Starts the official game** | No | No | ✓ Yes | ✓ Yes | ✓ Yes | ✓ Yes, on Steam |
+| **Mod profiles** | Uses r2modman's | ✓ Yes | ✓ Yes | No | ✓ Yes | ✓ Yes |
 | **Mods from GitHub or GitLab** | No | No | ✓ Yes | No | No | No |
-| **Launch options** | No | No | ✓ Yes | ✓ Yes | Unclear | No |
+| **Launch options** | No | No | ✓ Yes | ✓ Yes | ✓ Yes | ✓ Yes |
 | **Dedicated server tools** | No | No | ✓ Yes | No | No | No |
 | **Linux** | No | ✓ Yes | No | ✓ Yes | ✓ Yes | ✓ Yes |
 | **Other games** | No | No | No | No | ✓ Yes | No |
-| **Newest version from** | December 2026 | September 2025 | November 2025 | April 2025 | December 2026 | March 2025 |
+| **Newest version from** | December 2026 | May 2026 | November 2025 | April 2025 | December 2026 | March 2025 |
 
-Checked on December 24, 2026, from [Northstar's comparison of installers](https://docs.northstar.tf/Wiki/installing-northstar/northstar-installers/), [its FAQ](https://docs.northstar.tf/Wiki/faq/), [its website](https://northstar.tf/), and each project's page. "Not listed" means the project's own pages don't mention it.
+Checked on December 25, 2026, from [Northstar's comparison of installers](https://docs.northstar.tf/Wiki/installing-northstar/northstar-installers/), [its FAQ](https://docs.northstar.tf/Wiki/faq/), [its website](https://northstar.tf/), each project's page, and the code of Ion and the managers. "Not listed" means the project's own pages don't mention it.
 
 Something wrong or out of date? [Open an issue](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/issues).
