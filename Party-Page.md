@@ -1,34 +1,86 @@
-> This page is about 1.6. In 1.7 the Party page is new: see [[New in Labs]].
-
 The Party page is where everything happens. Open it from:
-- **PartyUp > Party** in the lobby menu
-- The **Party** button at the bottom of the main menu or the in-match pause menu
+- **Party** in the lobby menu
+- **Party** at the bottom of the main menu, the pause menu and the private match lobby
+- a key: **Party Page** under PartyUp in the game's Key Bindings
 - `party menu` in the console
 
-It has dark panels: the party name bar on top, then three columns, and a status bar at the bottom for notices.
+What you can do is on the left, and the box below it says what each thing does. Everyone in the party shows as a callsign card. Click a free place to invite someone, or a member for more options.
 
-## Top bar (party leader)
-Type a name in the box and click **Set Party Name**. The name and tag show in party chat and on the Party page.
+![Party page](https://raw.githubusercontent.com/ZeroFoxtrotAlpha/PartyUp-TF2/main/docs/images/1.7/party-page.jpg)
 
-## Party column
+## When you're not in a party
 | Button | What it does |
 |---|---|
-| **Create Party** / **Join <name>'s Party** | Start a party, or accept an invite |
-| **Invite Friends** | Your Steam friends list with search (see [[Inviting and Following]]) |
-| **>> Rejoin ... Match <<** | Shows when you can get back into a match (see [[Private Matches]]) |
-| **>> I'm Ready <<** / **Ready (Click to Undo)** | Members: mark yourself ready, or click again to take it back |
-| **Host Private Match** / **Stop Hosting** | Leader: host the party's own match over Steam P2P. Shows how many aren't ready yet |
-| **Quick Chat...** | During a match: send a quick party message |
-| **Rejoin Last Party** | When you're not in a party: get back into the last one |
-| **People and Recent...** | Your favorites, muted, blocked and recent players, all clickable, with **Invite All Recent** and **Invite to Party** |
-| **More...** | Diagnostics, Check My Network, check for updates, key bind tips, every command |
-| **Leave Party** | Leave |
+| **Join (name)'s Party** | Accept an invite |
+| **Invite Friends** | Pick from your Steam friends. A party starts with the first invite |
+| **Create Party** | Start one of your own |
+| **Rejoin Last Party** | Go back to the party you were in last |
 
-## Settings column
-Follow Leader, Follow Warning (seconds before you're pulled out of a match), Do Not Disturb (off / on / favorites only), Private Party, Sounds, Compact Chat, Streamer Mode and Colorblind Colors. Click a setting to change it.
+## The leader
+| Button | What it does |
+|---|---|
+| **Host Private Match** | A private match for the party on your PC (see [[Private Matches]]) |
+| **Find a Server** | Joins the busiest server with room for the whole party |
+| **Browse Servers** | Every server, with players, map and mode. Pick one and the party follows |
+| **Rejoin Last Match** / **Host Last Match Again** | For 15 minutes after you leave a match |
+| **Stop Hosting** | Ends your private match for the party |
 
-## Members column
-Shows the party name, the leader and where the leader is, then each member with a green **Ready** or red **Not Ready** tag (hidden while you're in a server). Click a member to make them leader, remove them (leader only), mute or unmute, favorite, or block.
+Starting something new waits until everyone is ready. For a rejoin, only whoever joined the party since that match has to ready up.
 
-## People and Recent
-A clickable list: favorites, muted and blocked players first, then recent players. Click someone to favorite, mute or block them, or undo it. **Invite All Recent** invites your last party, and **Invite to Party** invites one person. No typing needed.
+## Members
+| Button | What it does |
+|---|---|
+| **Ready Up** / **Not Ready** | Tell the leader you're ready, or take it back |
+| **Rejoin the Leader's Match** | Go to the match your leader is in |
+| **Sync and Join** | Get the mods the leader's match needs, and go there (see [[Inviting and Following]]) |
+
+## Everyone
+| Button | What it does |
+|---|---|
+| **Let (name) In** | Someone asked to join from Discord |
+| **Quick Chat** | During a match: send the party a quick line |
+| **Switch Teams** | In the private match lobby |
+| **Share Spotify Jam** | Copy your Jam's invite link in Spotify, then click this. The party gets a Join button |
+| **Recent Players** | People you've played with. Invite them again, or favorite, mute and block |
+| **Voice Chat** | Your microphone and output, volume, and when the party hears you |
+| **Party Settings** | See below |
+| **Help and Tools** | See below |
+| **Leave Party** | Someone else becomes the leader if you were |
+
+In a match:
+
+![Party page during a match](https://raw.githubusercontent.com/ZeroFoxtrotAlpha/PartyUp-TF2/main/docs/images/1.7/party-page-match.jpg)
+
+While you host a private match:
+
+![Party page while hosting](https://raw.githubusercontent.com/ZeroFoxtrotAlpha/PartyUp-TF2/main/docs/images/1.7/party-page-hosting.jpg)
+
+## Click a member
+**Add to Favorites**, **Mute** and **Block**, and **Join Spotify Jam** if they share one. The leader also has **Make Party Leader** and **Remove from Party**.
+
+## Voice Chat
+**Party Voice Chat** has four choices:
+- **Push to Talk:** hold your talk key. Set **Party Push to Talk** in Key Bindings.
+- **Always On:** the party hears you whenever you're louder than the activation threshold.
+- **Muted:** you hear them, they don't hear you.
+- **Off:** no party voice chat. The game's own voice chat isn't changed.
+
+**Test Microphone** lets you hear yourself the way the party would.
+
+![Voice Chat page](https://raw.githubusercontent.com/ZeroFoxtrotAlpha/PartyUp-TF2/main/docs/images/1.7/voice-chat.jpg)
+
+## Party Settings
+Following, the in-match display, chat, sounds, privacy, Spotify, Discord and your party's name.
+
+- **Follow Countdown** is how long you get when the leader moves on in the middle of your match.
+- **Wait When Full** keeps your place when the leader's server is full.
+- **AFK Detection** marks you after five minutes without input, so the party doesn't have to wait.
+- **Discord Status** is **Off**, **Next to Northstar's** or **PartyUp Only**. PartyUp Only turns off Northstar's own status, from the next time you start the game.
+- **Streamer Mode** hides everyone else's names on the party screens.
+
+![Party Settings](https://raw.githubusercontent.com/ZeroFoxtrotAlpha/PartyUp-TF2/main/docs/images/1.7/party-settings.jpg)
+
+## Help and Tools
+**Key Bindings**, **Chat Commands**, **Network Check**, **Check for Updates**, **PartyUp Manager** and **Diagnostics**.
+
+![Help and Tools](https://raw.githubusercontent.com/ZeroFoxtrotAlpha/PartyUp-TF2/main/docs/images/1.7/help-and-tools.jpg)
