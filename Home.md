@@ -2,7 +2,9 @@
 
 ![The lobby](https://raw.githubusercontent.com/ZeroFoxtrotAlpha/PartyUp-TF2/main/docs/images/1.7/lobby.jpg)
 
-Current version: **PartyUp 1.7.0** ([release](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/releases/tag/1.7.0) · [changelog](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/blob/main/package/CHANGELOG.md)) and **PartyUp Manager 0.3.0** ([release](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/releases/tag/manager-0.3.0) · [changelog](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/blob/main/installer/CHANGELOG.md)). This wiki is about these versions.
+Current version: **PartyUp 1.7.0** ([release](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/releases/tag/1.7.0) · [changelog](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/blob/main/package/CHANGELOG.md)) and **PartyUp Manager 0.3.0** ([release](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/releases/tag/manager-0.3.0) · [changelog](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/blob/main/installer/CHANGELOG.md)). This wiki is about these versions. There's also a [website](https://zerofoxtrotalpha.github.io/PartyUp-TF2/).
+
+Made by **David Vernon** ([ZeroFoxtrotAlpha](https://github.com/ZeroFoxtrotAlpha)).
 
 ## Start here
 - [[What's New]]: what changed since 1.6.1, with pictures
@@ -13,8 +15,10 @@ Current version: **PartyUp 1.7.0** ([release](https://github.com/ZeroFoxtrotAlph
 - [[Private Matches]]: hosting, ready up, loadouts and rejoining
 - [[Chat Commands]]: every `/p` command and key bindings
 - [[Troubleshooting]]: common problems and how to report a bug
+- [[How It Compares]]: PartyUp next to Ion, FlightCore, VTOL, Viper, r2modman and Papa
 - [[Release Channels]]: Stable, Beta, Alpha and Labs
 - [[Building from Source]]: building the plugin, helper and manager
+- [[Credits]]: who makes it, what it's built with, and how much code it is
 
 ## Requirements
 - Titanfall 2 **owned on Steam**, with Steam and the EA app installed and signed in.
