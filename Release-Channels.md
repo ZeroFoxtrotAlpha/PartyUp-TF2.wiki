@@ -1,4 +1,4 @@
-PartyUp ships on four channels. Pick yours in the PartyUp Manager under **Versions → PartyUp Channel**.
+PartyUp ships on four channels. Pick yours in the PartyUp Manager under **Versions → PartyUp Channel**. Beta, Alpha and Labs show up there while they have a test build that's newer than stable.
 
 | Channel | Branch | What it is | Where it's released | Now |
 |---|---|---|---|---|
