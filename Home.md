@@ -27,9 +27,10 @@ Made by **David Vernon** ([ZeroFoxtrotAlpha](https://github.com/ZeroFoxtrotAlpha
 
 ## What's next
 In this order, with no dates yet:
-- **1.7.1:** every page works with a controller. In a match, tap D-pad Right for a Party Ping, or hold it for Quick Chat and to mute your microphone. It also fixes loadouts that sometimes don't come through in private matches and has them ready before you load in, and makes the password box on Connect with Password visible again. The plan is to make Frontier Defense playable in private matches too.
+- **1.7.1:** every page works with a controller. In a match, tap D-pad Right for a Party Ping, or hold it for Quick Chat and to mute your microphone. It also fixes loadouts that sometimes don't come through in private matches and has them ready before you load in, and makes the password box on Connect with Password visible again.
 - **1.8.0:** the manager becomes the only launcher you need. It installs, updates and starts [Titanfall 2 VR](https://github.com/CircuitLord/CircuitLordVRModInstaller), CircuitLord's VR mod. A small arrow next to Play picks Northstar, VR or the official game, and Play remembers it, so it stays one click. The game starts through Steam, which brings the Steam overlay (Shift+Tab), Steam's on-screen keyboard, and ready-made layouts for the Steam Deck, the Steam Controller and other controllers, with push to talk on a back button. The manager also gets launch options, mod profiles, mods from a file and other Northstar versions.
 - **1.9.0:** Linux, tested on the Steam Deck and Steam Machine first, with a PartyUp Manager for Linux. The manager works with touch, mouse and keyboard, or a controller, on Windows too. PartyUp gets a larger layout for touch, voice chat included.
+- **Frontier Defense:** PartyUp gets its own version of the mode for private matches, with nothing else to install. It starts with one map and comes when it's ready, after 1.7.1.
 - **Also planned:** PartyUp in other languages, and installing a mod in the manager by pasting its GitHub or GitLab link. These can arrive in any version.
 
 Planned, but not scheduled:
