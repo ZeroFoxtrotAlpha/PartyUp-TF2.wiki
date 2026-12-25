@@ -18,7 +18,7 @@ The leader is whoever created the party, or whoever it was handed to with `/p le
 - On public servers, members wait a few seconds for the leader to finish joining, so both sign-ins don't collide.
 - Members in the middle of a match get a warning first (8 seconds by default; set it with **Follow Warning** or `/p delay <0-30>`).
 - PartyUp follows the exact server, and falls back to the server name when it can't tell two servers apart.
-- If the server needs mods you don't have, PartyUp lists them instead of failing silently.
+- If the server needs mods you don't have, PartyUp lists them instead of failing silently. In [[1.7|New in Labs]], **Sync and Join** gets them for you.
 - `/p stay` stops following; `/p follow` turns it back on and retries.
 
 Following pauses when you leave the leader's server yourself, after 3 failed joins, and right after the leader changes. If the leader moves again while you're joining, you follow them to the new server.
