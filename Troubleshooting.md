@@ -9,7 +9,8 @@
 | *"Authentication Failed"* when following the leader | If a server is in the middle of a map change, PartyUp tries again by itself after a few seconds. |
 | The leader's Server Browser is greyed out | Someone isn't ready. Click it to see who. See [[Private Matches]]. Members' buttons are locked: only the leader starts. |
 | A private match join times out | Run `/p netcheck` on both PCs, then send `/p diag` from both with your bug report. |
-| Wrong or default loadouts in a private match | Open your own lobby once, so PartyUp sees your loadouts, then rejoin. PartyUp names any item it couldn't apply. |
+| Wrong or default loadouts in a private match | Open your own lobby once, so PartyUp sees your loadouts, then rejoin. PartyUp names any item it couldn't apply. If they go back to the defaults when the match starts, that's a known problem in 1.7.0. The fix is planned for 1.7.1. |
+| **Connect with Password** shows no box to type in | A known problem in 1.7.0: the box is hidden, but it should still take what you type. Type the password and press Enter, or join from the manager's **Servers** page, which asks for it. The fix is planned for 1.7.1. |
 | The party can't hear you | Open **Voice Chat** on the Party page. Check the mode and the microphone, and use **Test Microphone**. Push to Talk needs a key: **Party Push to Talk** in Key Bindings. |
 | Northstar's Discord status is gone | **PartyUp Only** under **Discord Status** in Party Settings turns it off. Pick another choice and restart the game. |
 | Party page says Steam isn't available | Start Steam and sign in, or use **Play** in the PartyUp Manager, which starts Steam for you. You must own Titanfall 2 on Steam. |
