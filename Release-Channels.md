@@ -9,6 +9,8 @@ PartyUp ships on four channels. Pick yours in the PartyUp Manager under **Versio
 
 Work moves upward: labs → alpha → beta → main. After a stable release, every branch is brought up to it, and a channel without a newer test build gives you the stable version.
 
+On Thunderstore, PartyUp isn't listed between an update and a moderator's approval of it. The PartyUp Manager has new versions right away.
+
 1.7 is the version that's maintained from here: fixes and small additions.
 
 ## Tags
