@@ -1,4 +1,4 @@
-PartyUp and the PartyUp Manager are designed, built and maintained by **David Vernon** ([ZeroFoxtrotAlpha](https://github.com/ZeroFoxtrotAlpha)).
+PartyUp and the PartyUp Manager are designed, built and maintained by **David Vernon** ([ZeroFoxtrotAlpha](https://github.com/ZeroFoxtrotAlpha)). Development is AI-assisted, given the size of the project.
 
 PartyUp is [open source](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2), under the [MIT License](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/blob/main/LICENSE).
 
