@@ -15,7 +15,9 @@
 
 **Project**
 - [Website](https://zerofoxtrotalpha.github.io/PartyUp-TF2/)
+- [[How It Compares]]
 - [[Release Channels]]
 - [[Building from Source]]
+- [[Credits]]
 - [Roadmap](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/blob/main/ROADMAP.md)
 - [Changelog](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/blob/main/package/CHANGELOG.md)
