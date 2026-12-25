@@ -1,15 +1,13 @@
 **[[Home]]**
 
 **Getting started**
+- [[What's New]]
 - [[Installing]]
 - [[PartyUp Manager]]
 - [[Party Page]]
 - [[Inviting and Following]]
 - [[Private Matches]]
 - [[Chat Commands]]
-
-**Next version**
-- [[New in Labs]]
 
 **Help**
 - [[Troubleshooting]]
