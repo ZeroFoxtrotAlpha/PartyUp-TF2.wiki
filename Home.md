@@ -27,9 +27,9 @@ Made by **David Vernon** ([ZeroFoxtrotAlpha](https://github.com/ZeroFoxtrotAlpha
 
 ## What's next
 In this order, with no dates yet:
-- **1.7.1:** every page works with a controller. In a match, tap D-pad Right for a Party Ping, or hold it for Quick Chat. It also fixes loadouts that sometimes don't come through in private matches, and the hidden password box on Connect with Password.
-- **1.8.0:** the game starts through Steam, which brings the Steam overlay (Shift+Tab), Steam's on-screen keyboard, and ready-made layouts for the Steam Deck, the Steam Controller and other controllers. The manager also gets launch options, mod profiles and a way to start the official game.
-- **1.9.0:** Linux, tested on the Steam Deck and Steam Machine first, with a PartyUp Manager for Linux and larger buttons for touch.
+- **1.7.1:** every page works with a controller. In a match, tap D-pad Right for a Party Ping, or hold it for Quick Chat and to mute your microphone. It also fixes loadouts that sometimes don't come through in private matches, and the hidden password box on Connect with Password.
+- **1.8.0:** the game starts through Steam, which brings the Steam overlay (Shift+Tab), Steam's on-screen keyboard, and ready-made layouts for the Steam Deck, the Steam Controller and other controllers, with push to talk on a back button. The manager also gets launch options, mod profiles and a way to start the official game.
+- **1.9.0:** Linux, tested on the Steam Deck and Steam Machine first, with a PartyUp Manager for Linux that works with touch, mouse and keyboard, or a controller. PartyUp gets larger buttons for touch, voice chat included.
 
 Planned, but not scheduled:
 - **VR support,** for when multiplayer is back in [Titanfall 2 VR](https://github.com/CircuitLord/CircuitLordVRModInstaller).
