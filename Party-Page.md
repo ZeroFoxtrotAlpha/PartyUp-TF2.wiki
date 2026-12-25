@@ -1,3 +1,5 @@
+> This page is about 1.6. In 1.7 the Party page is new: see [[New in Labs]].
+
 The Party page is where everything happens. Open it from:
 - **PartyUp > Party** in the lobby menu
 - The **Party** button at the bottom of the main menu or the in-match pause menu
