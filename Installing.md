@@ -10,7 +10,7 @@ What each page of the manager does is under [[PartyUp Manager]].
 Every install keeps a backup of the PartyUp version you had and puts it back if anything fails.
 
 ## Option 2: r2modman or Thunderstore Mod Manager
-Pick **Northstar**, search for **PartyUp**, and install. Thunderstore only has stable releases, and a new version can take a while to show up there.
+Pick **Northstar**, search for **PartyUp**, and install. Thunderstore only has stable releases. After each update, PartyUp isn't listed there until a moderator approves it, so use the PartyUp Manager in the meantime.
 
 ## Option 3: by hand
 1. Download `PartyUp-<version>.zip` from [Releases](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/releases/latest).
