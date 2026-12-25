@@ -24,7 +24,7 @@ Your mods, and Thunderstore's Northstar mods under **Browse Thunderstore**: sear
 ![Mods](https://raw.githubusercontent.com/ZeroFoxtrotAlpha/PartyUp-TF2/main/docs/images/manager/mods.jpg)
 
 ## Versions
-Your **PartyUp Channel** (Stable, Beta, Alpha or Labs), and every PartyUp release with what's new in it.
+Your **PartyUp Channel**, and every PartyUp release with what's new in it. Beta, Alpha and Labs show up while they have a test build that's newer than stable (see [[Release Channels]]).
 
 ![Versions](https://raw.githubusercontent.com/ZeroFoxtrotAlpha/PartyUp-TF2/main/docs/images/manager/versions.jpg)
 
