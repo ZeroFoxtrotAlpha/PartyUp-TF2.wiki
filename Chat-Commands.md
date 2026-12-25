@@ -39,4 +39,18 @@ bind F7 "party q 1"
 bind F8 "party menu"
 ```
 
-A keybinds screen is planned for 1.7.
+## New in 1.7 Labs
+
+| Command | What it does |
+|---|---|
+| `/p sync` | Get the mods the leader's match needs, then join |
+| `/p find [map or mode]` / `/p servers` | Join the busiest server with room for the party / list them all |
+| `/p switch` | Switch teams in a private match lobby |
+| `/p voice` | Open Voice Chat. `/p voice off/push/always/mute` changes the mode |
+| `/p letin` | Let in whoever asked to join from Discord |
+| `/p jam <link>` | Share a Spotify Jam link |
+| `/p settings` | Open Party Settings |
+| `/p manager` | Open the PartyUp Manager (0.3.0-testing.4 or newer) |
+| `/p keys` | Open the Key Bindings page |
+
+In 1.7 the game's own **Mouse/Keyboard Bindings** page has a **PartyUp** section: the Party page, quick chat, party chat, push to talk, mute, ping, ready up and rejoin.
