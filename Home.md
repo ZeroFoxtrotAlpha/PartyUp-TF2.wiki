@@ -37,5 +37,6 @@ Planned, but not scheduled:
 - **Parties in VR,** for when multiplayer is back in Titanfall 2 VR.
 - **Campaign co-op** with your party, using [cat_or_not](https://github.com/catornot)'s co-op work for Northstar or [CoopLab](https://github.com/Lutzemon/cooplab).
 - **VR campaign co-op** with your party, once the two above work together.
+- **The manager in app stores,** first on Flathub for Linux and the Steam Deck, then on Steam. Both have to accept it first. It stays free.
 
 The full list is in the [roadmap](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/blob/main/ROADMAP.md). Ideas and bugs: [open an issue](https://github.com/ZeroFoxtrotAlpha/PartyUp-TF2/issues).
