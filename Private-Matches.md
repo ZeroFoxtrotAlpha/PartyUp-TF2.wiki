@@ -29,6 +29,8 @@ Members join the host's PC without Northstar's sign-in, which would normally sta
 
 Open your own lobby once before joining, so PartyUp has seen your loadouts. Party chat shows the progress.
 
+**Known problem in 1.7.0:** members' loadouts can go back to the defaults when the match starts. The fix is planned for 1.7.1.
+
 Changes you make to your loadouts in a private match are kept. They're saved to your own when you're back in your lobby.
 
 ## The leader's mods
