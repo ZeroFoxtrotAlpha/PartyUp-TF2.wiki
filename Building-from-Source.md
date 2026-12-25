@@ -34,4 +34,4 @@ Squirrel scripts (menus, chat)  <->  PartyUp.dll (Northstar plugin)  <->  PartyU
 ## Releasing
 1. Raise the version in `package/manifest.json`, `mod.json`, `partyup_commands.nut` and `plugin/Cargo.toml`.
 2. Add a `CHANGELOG.md` entry.
-3. Release to **beta** first (a `-beta.N` pre-release), and to stable only once it's been played. Create the GitHub release on the matching branch and attach `PartyUp-<tag>.zip` (see [[Release Channels]]).
+3. Release to a test channel first (labs, alpha or beta), and to stable only once it's been played. Create the GitHub release on the matching branch and attach `PartyUp-<tag>.zip` (see [[Release Channels]]).
